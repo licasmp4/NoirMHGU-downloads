@@ -1,88 +1,204 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Noir MH · Monster Hunter no PC</title>
-<meta name="description" content="Launcher do MHGURecomp com o visual do Noir: jogar, amigos, mods do GameBanana e atualização automática.">
+<meta name="description" content="Monster Hunter Generations Ultimate no PC com o port nativo MHGURecomp: até 4K, amigos online, mods do GameBanana em um clique e atualização sozinho. Windows, de graça.">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="img/icon.png">
-<style>
-@font-face { font-family: Inter; src: url(fonts/Inter-Regular.ttf); font-weight: 400; }
-@font-face { font-family: Inter; src: url(fonts/Inter-SemiBold.ttf); font-weight: 600; }
-@font-face { font-family: Display; src: url(fonts/InterDisplay-Bold.ttf); font-weight: 700; }
-* { box-sizing: border-box; margin: 0; }
-html { background: #050506; color: #f4f1ee; font: 400 16px/1.55 Inter, system-ui, sans-serif; }
-body { min-height: 100vh; overflow-x: hidden; }
-.bg { position: fixed; inset: -20%; z-index: -1; filter: blur(80px); opacity: .85;
-  background: radial-gradient(40% 35% at 20% 25%, #5a1712, transparent 70%), radial-gradient(35% 30% at 80% 20%, #3b2410, transparent 70%),
-              radial-gradient(45% 40% at 60% 85%, #2a0d0b, transparent 70%); animation: drift 22s ease-in-out infinite alternate; }
-@keyframes drift { to { transform: translate(3%, -2%) scale(1.06); } }
-.wrap { max-width: 1080px; margin: 0 auto; padding: 32px 28px 60px; }
-nav { display: flex; align-items: center; gap: 12px; }
-nav img { width: 38px; height: 38px; border-radius: 10px; }
-.brand { font: 700 22px Display; letter-spacing: -.02em; } .brand em { font: 500 22px Inter; font-style: normal; color: rgba(255,255,255,.5); margin-left: 7px; }
-nav a.gh { margin-left: auto; color: rgba(255,255,255,.65); text-decoration: none; font-weight: 600; font-size: 14px; }
-.hero { display: grid; grid-template-columns: 1.25fr .75fr; gap: 40px; align-items: center; padding: 90px 0 60px; }
-.kicker { font: 600 12px Inter; letter-spacing: .28em; text-transform: uppercase; color: rgba(255,255,255,.55); }
-h1 { font: 700 clamp(44px, 7vw, 82px)/1 Display; letter-spacing: -.035em; margin: 16px 0 14px; }
-.sub { font-size: 19px; color: rgba(255,255,255,.72); max-width: 520px; }
-.cta { display: flex; gap: 12px; margin-top: 34px; flex-wrap: wrap; align-items: center; }
-.btn { height: 54px; padding: 0 28px; border-radius: 27px; display: inline-flex; align-items: center; gap: 10px; font: 600 16px Inter; text-decoration: none;
-  background: #f4f1ee; color: #0a0a0b; box-shadow: 0 10px 40px rgba(255,255,255,.12); transition: transform .3s cubic-bezier(.3,1.5,.5,1), box-shadow .3s; }
-.btn:hover { transform: translateY(-2px); box-shadow: 0 16px 50px rgba(255,255,255,.2); }
-.btn.glass { background: rgba(255,255,255,.07); color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,.16); backdrop-filter: blur(20px); }
-.meta { font-size: 13px; color: rgba(255,255,255,.5); margin-top: 14px; }
-.ghost { width: 100%; max-width: 300px; justify-self: center; animation: float 4.2s ease-in-out infinite; filter: drop-shadow(0 30px 40px rgba(0,0,0,.5)); }
-@keyframes float { 50% { transform: translateY(-14px) rotate(-1.5deg); } }
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.card { padding: 26px; border-radius: 26px; background: linear-gradient(160deg, rgba(40,40,46,.55), rgba(10,10,12,.7)); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), inset 0 0 0 1px rgba(255,255,255,.05);
-  backdrop-filter: blur(24px) saturate(1.3); }
-.card b { display: block; font: 700 20px Display; margin-bottom: 6px; } .card p { color: rgba(255,255,255,.66); font-size: 14.5px; }
-h2 { font: 700 30px Display; letter-spacing: -.02em; margin: 70px 0 18px; }
-ol { padding-left: 22px; color: rgba(255,255,255,.75); } ol li { margin: 8px 0; } code { font-size: 14px; background: rgba(255,255,255,.08); padding: 2px 7px; border-radius: 6px; }
-.legal { margin-top: 70px; padding: 22px 26px; border-radius: 20px; background: rgba(255,90,90,.06); box-shadow: inset 0 0 0 1px rgba(255,120,100,.16); color: rgba(255,255,255,.7); font-size: 14px; }
-.legal b { color: #ffb39c; }
-footer { margin-top: 40px; color: rgba(255,255,255,.4); font-size: 13px; } footer a { color: rgba(255,255,255,.65); }
-@media (max-width: 800px) { .hero { grid-template-columns: 1fr; padding-top: 50px; } .ghost { max-width: 190px; } .cards { grid-template-columns: 1fr; } }
-</style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Noir MH · Monster Hunter no PC">
+<meta property="og:description" content="Até 4K, amigos online, mods do GameBanana em um clique e atualização sozinho. Windows, de graça.">
+<meta property="og:image" content="https://licasmp4.github.io/NoirMHGU-downloads/img/s/home.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/InterDisplay-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/mh.css">
+<script>
+  // abertura: inteira na 1ª visita, curta nas outras; uma vez por visita; nunca pra robô nem com movimento reduzido
+  try {
+    var R = document.documentElement, F = /[?&]abertura(=curta)?/.exec(location.search);
+    if (F) { R.classList.add("com-intro"); if (F[1]) R.classList.add("ab-curta"); }
+    else if (!navigator.webdriver && !sessionStorage.getItem("nmh_intro") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      R.classList.add("com-intro");
+      if (localStorage.getItem("nmh_intro_vista")) R.classList.add("ab-curta");
+    }
+    R.classList.add("js");
+  } catch (e) {}
+</script>
 </head>
 <body>
-<div class="bg"></div>
-<div class="wrap">
-  <nav><img src="img/icon.png" alt=""><span class="brand">Noir<em>MH</em></span><a class="gh" href="https://github.com/licasmp4/NoirMHGU-downloads/releases">Todas as versões</a></nav>
-  <section class="hero">
-    <div>
-      <div class="kicker">Monster Hunter no PC</div>
-      <h1>Cace com o visual do Noir.</h1>
-      <p class="sub">O launcher do MHGURecomp: jogar em 4K, caçar com os amigos, baixar mods do GameBanana com um clique e receber atualizações sozinho.</p>
-      <div class="cta">
-        <a class="btn" id="dl" href="https://github.com/licasmp4/NoirMHGU-downloads/releases/latest/download/NoirMHGU-Setup.exe">Baixar para Windows</a>
-        <a class="btn glass" href="#como">Como instalar</a>
-      </div>
-      <div class="meta" id="ver">Windows 10 e 11 · 64 bits</div>
-    </div>
-    <img class="ghost" src="img/fantasma.png" alt="">
-  </section>
-  <div class="cards">
-    <div class="card"><b>Gráfico no máximo</b><p>Até 4K mesmo em monitor Full HD, MSAA, oclusão de ambiente e nitidez. Tudo ajustável no menu F1 dentro do jogo.</p></div>
-    <div class="card"><b>Jogar junto</b><p>Veja quem está online, o HR, a arma e a missão de cada amigo, e entre no hub deles. Quem usa mods aparece marcado.</p></div>
-    <div class="card"><b>Mods e tradução</b><p>Explore os mods do GameBanana, instale com um clique e ligue ou desligue antes de jogar. Tradução PT-BR incluída.</p></div>
-  </div>
-  <h2 id="como">Como instalar</h2>
-  <ol>
-    <li>Baixe e abra o <code>NoirMHGU-Setup.exe</code>. Se o Windows mostrar "O Windows protegeu o seu PC", clique em <b>Mais informações</b> e <b>Executar assim mesmo</b> (o instalador ainda não tem assinatura paga).</li>
-    <li>Na primeira vez, o launcher pede os arquivos do <b>seu</b> Switch: as chaves (<code>prod.keys</code>) e o jogo (versão 1.4.0), que você mesmo copiou do seu console.</li>
-    <li>Pronto: clique em <b>Jogar</b>. Quando sair versão nova, aparece o botão <b>Atualizar</b> no alto do launcher.</li>
-  </ol>
-  <div class="legal"><b>Nada de jogo aqui.</b> Este projeto não distribui o jogo, as chaves nem nenhum arquivo da Nintendo ou da Capcom, e não vai distribuir. Use só o jogo que você comprou, copiado do seu próprio Switch. Monster Hunter Generations Ultimate © CAPCOM. Projeto de fãs, sem ligação com a Capcom ou a Nintendo.</div>
-  <footer>Port para PC: <a href="https://github.com/morerokk/MHGURecomp">MHGURecomp, por morerokk</a> (MIT) · Launcher e visual: licas.mp3, com o design do Noir.</footer>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__fundo"></div>
+  <div class="intro__palavra">noir</div>
 </div>
-<script>
-fetch('https://api.github.com/repos/licasmp4/NoirMHGU-downloads/releases/latest').then(r => r.ok ? r.json() : null).then(r => {
-  if (!r) return;
-  const a = (r.assets || []).find(x => /^NoirMHGU-Setup.*\.exe$/.test(x.name));
-  document.getElementById('ver').textContent = `Versão ${r.tag_name.replace(/^v/, '')}${a ? ' · ' + Math.round(a.size / 1e6) + ' MB' : ''} · Windows 10 e 11 · 64 bits`;
-}).catch(() => {});
-</script>
+
+<header class="topo">
+  <a class="topo__marca" href="#inicio" aria-label="Noir MH, início">
+    <img class="topo__icone" src="img/icon.png" width="30" height="30" alt="">
+    <span class="palavra">noir</span>
+  </a>
+  <nav class="topo__links" aria-label="Seções">
+    <a href="#como">Como funciona</a>
+    <a href="#jogos">Jogos</a>
+    <a href="#perguntas">Perguntas</a>
+  </nav>
+  <a class="botao botao--claro botao--p" href="https://github.com/licasmp4/NoirMHGU-downloads/releases/latest/download/NoirMHGU-Setup.exe">Baixar</a>
+</header>
+
+<main id="inicio">
+
+  <section class="heroi">
+    <div class="heroi__texto">
+      <h1 class="heroi__titulo">O seu Monster Hunter no PC, do jeito que ele merece.</h1>
+      <p class="heroi__sub">Generations Ultimate rodando nativo em até 4K, com os amigos online, mods do GameBanana em um clique e atualização sozinho. Windows, de graça. O jogo é o seu.</p>
+      <div class="baixar" id="baixar">
+        <a class="botao botao--claro" data-principal href="https://github.com/licasmp4/NoirMHGU-downloads/releases/latest/download/NoirMHGU-Setup.exe">Baixar pro Windows</a>
+        <span class="baixar__nota" id="nota">Windows 10 ou 11, 64 bits · de graça</span>
+      </div>
+    </div>
+    <figure class="heroi__palco">
+      <img class="janela" src="img/s/home.jpg" width="1440" height="900" fetchpriority="high" alt="O Início do Noir MH: o título Monster Hunter Generations Ultimate sobre o filme do jogo, o botão Jogar e o cartão do caçador com HR, arma e monstro favorito">
+    </figure>
+  </section>
+
+  <section class="sessao" id="como" aria-labelledby="sessao-titulo">
+    <div class="sessao__cabeca">
+      <h2 id="sessao-titulo">Da instalação à caçada</h2>
+      <p>Na primeira vez, o Noir MH lê os arquivos do seu próprio Switch e deixa tudo pronto. Estas são as telas de hoje, do jeito que aparecem no seu computador.</p>
+    </div>
+    <div class="sessao__corpo">
+      <ol class="sessao__lista">
+        <li class="cap" data-tela="0">
+          <span class="cap__n">1</span>
+          <h3>Abriu, é só jogar</h3>
+          <p>O filme do jogo de fundo, o seu caçador do lado e um botão. Quando um amigo abre um hub, aparece Entrar com ele no lugar.</p>
+          <img class="cap__img janela" src="img/s/home.jpg" width="1440" height="900" loading="lazy" alt="O Início do Noir MH">
+        </li>
+        <li class="cap" data-tela="1">
+          <span class="cap__n">2</span>
+          <h3>O seu caçador</h3>
+          <p>O nome grande, a foto e o banner (GIF também), o HR, as horas e as armas e monstros que você mais caça. Os amigos veem o mesmo perfil.</p>
+          <img class="cap__img janela" src="img/s/friends.jpg" width="1440" height="900" loading="lazy" alt="O perfil: o nome Caçador, Espada Longa, HR 87, e as listas de armas e monstros">
+        </li>
+        <li class="cap" data-tela="2">
+          <span class="cap__n">3</span>
+          <h3>Caçando agora</h3>
+          <p>Com o jogo aberto, o perfil mostra a missão, a área e a arma que você está usando naquele momento. Os amigos veem isso na lista deles.</p>
+          <img class="cap__img janela" src="img/s/playing.jpg" width="1440" height="900" loading="lazy" alt="O perfil durante a caçada: Glavenus, Volcanic Hollow área 5, arma agora Espada Longa">
+        </li>
+        <li class="cap" data-tela="3">
+          <span class="cap__n">4</span>
+          <h3>Mods em um clique</h3>
+          <p>A aba Explorar traz os mods do GameBanana com busca e categorias. Baixar já instala e liga. Cada mod vem marcado como só visual ou como mudança no jogo.</p>
+          <img class="cap__img janela" src="img/s/explore.jpg" width="1440" height="900" loading="lazy" alt="Explorar mods: busca, categorias e os cartões dos mods mais populares com o botão Baixar">
+        </li>
+        <li class="cap" data-tela="4">
+          <span class="cap__n">5</span>
+          <h3>A página de cada mod</h3>
+          <p>As fotos, a descrição, os arquivos e o link do autor. Se o mod mora em outro site, o Noir MH leva até lá em vez de baixar um arquivo vazio.</p>
+          <img class="cap__img janela" src="img/s/gbsheet.jpg" width="1440" height="900" loading="lazy" alt="A página do MHGU-HD-Project com as fotos, a descrição e os links do GitHub e do Google Drive">
+        </li>
+        <li class="cap" data-tela="5">
+          <span class="cap__n">6</span>
+          <h3>Junto, sem dessincronizar</h3>
+          <p>Antes de entrar num hub com mods ligados, o Noir MH mostra a lista e deixa jogar sem eles só daquela vez. Dentro do jogo, todo mundo vê quem está com mods.</p>
+          <img class="cap__img janela" src="img/s/warn.jpg" width="1440" height="900" loading="lazy" alt="O aviso Seus mods mudam o jogo, com a lista de mods e os botões Jogar sem mods e Jogar com mods">
+        </li>
+        <li class="cap" data-tela="6">
+          <span class="cap__n">7</span>
+          <h3>O gráfico no talo</h3>
+          <p>Presets prontos, resolução interna de até 4K mesmo em monitor Full HD, MSAA, filtro de textura, oclusão de ambiente e nitidez. Tudo também dentro do jogo, no F1.</p>
+          <img class="cap__img janela" src="img/s/settings2.jpg" width="1440" height="900" loading="lazy" alt="Os Ajustes: limite de FPS, os presets Máximo, Alto, Equilibrado e Leve, anti-serrilhado, filtro de textura e resolução interna">
+        </li>
+      </ol>
+      <div class="sessao__palco">
+        <div class="sessao__janela janela" aria-hidden="true">
+          <img src="img/s/home.jpg" width="1440" height="900" alt="" class="ativa">
+          <img src="img/s/friends.jpg" width="1440" height="900" alt="" loading="lazy">
+          <img src="img/s/playing.jpg" width="1440" height="900" alt="" loading="lazy">
+          <img src="img/s/explore.jpg" width="1440" height="900" alt="" loading="lazy">
+          <img src="img/s/gbsheet.jpg" width="1440" height="900" alt="" loading="lazy">
+          <img src="img/s/warn.jpg" width="1440" height="900" alt="" loading="lazy">
+          <img src="img/s/settings2.jpg" width="1440" height="900" alt="" loading="lazy">
+        </div>
+        <div class="sessao__marcas" aria-hidden="true"><i class="ativa"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="numeros numeros--brasa" aria-labelledby="numeros-titulo">
+    <div class="numeros__conteudo">
+      <h2 class="numeros__titulo" id="numeros-titulo">Feito pra caçar</h2>
+      <dl class="numeros__lista">
+        <div><dt>4K</dt><dd>de resolução interna, reduzida com filtro no seu monitor. O serrilhado some até em Full HD.</dd></div>
+        <div><dt>4</dt><dd>caçadores no mesmo hub, com o aviso de quem está com mods antes de sair pra missão.</dd></div>
+        <div><dt>1 clique</dt><dd>pra baixar, instalar e ligar um mod do GameBanana. Outro clique pra atualizar o launcher.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="jogos" id="jogos" aria-labelledby="jogos-titulo">
+    <div class="jogos__cabeca">
+      <h2 id="jogos-titulo">Os jogos</h2>
+      <p>Cada jogo roda num port nativo feito pela comunidade. O Noir MH instala, configura e abre.</p>
+    </div>
+    <ul class="jogos__lista">
+      <li class="jogo">
+        <img src="img/s/cover-gu.jpg" width="512" height="512" loading="lazy" alt="">
+        <div><h3>Generations Ultimate</h3><p>Switch, versão 1.4.0. Port <a href="https://github.com/morerokk/MHGURecomp">MHGURecomp</a>, do morerokk.</p></div>
+        <span class="jogo__estado jogo__estado--pronto">Pronto</span>
+      </li>
+      <li class="jogo">
+        <div class="jogo__vazio" aria-hidden="true">4U</div>
+        <div><h3>4 Ultimate</h3><p>3DS, Europa e América (.cci do seu cartucho). Port <a href="https://github.com/Mango77x/MHForever">MHForever</a>, do Mango77x: o Noir MH baixa e configura.</p></div>
+        <span class="jogo__estado jogo__estado--pronto">Novo</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="perguntas" id="perguntas" aria-labelledby="perguntas-titulo">
+    <h2 id="perguntas-titulo">Perguntas</h2>
+    <div class="perguntas__colunas">
+      <div class="pergunta"><h3>O jogo vem junto?</h3><p>Não, e não vai vir. Distribuir o jogo, as chaves ou qualquer arquivo da Nintendo ou da Capcom é pirataria. O Noir MH usa o jogo que você comprou, copiado do seu próprio console.</p></div>
+      <div class="pergunta"><h3>É de graça mesmo?</h3><p>É. Sem conta, sem chave e sem cartão. O port é de código aberto, e o launcher também é de graça.</p></div>
+      <div class="pergunta"><h3>Do que eu preciso?</h3><p>Um PC com Windows 10 ou 11 de 64 bits, uma placa de vídeo com Vulkan, as chaves do seu Switch (prod.keys) e o jogo na versão 1.4.0.</p></div>
+      <div class="pergunta"><h3>Como eu atualizo?</h3><p>Não precisa baixar de novo. Quando sai versão nova, aparece Atualizar no alto do launcher: ele baixa só o que mudou, instala e abre de novo.</p></div>
+      <div class="pergunta"><h3>Dá pra jogar online com quem não usa mods?</h3><p>Com mods só visuais (textura, tradução, interface, música), dá. Mods que mudam o jogo e cheats precisam ser os mesmos pra todo mundo do hub. O launcher avisa antes.</p></div>
+      <div class="pergunta"><h3>Meu save do Switch funciona?</h3><p>Funciona, nos dois sentidos. Em Ajustes › Save e Switch, o Noir MH cria o backup no formato do JKSV ou do Checkpoint no cartão SD, e traz de volta guardando o save antigo antes.</p></div>
+      <div class="pergunta"><h3>O Windows disse que o app pode ser perigoso</h3><p>O instalador ainda não tem a assinatura paga da Microsoft, então o Windows não o conhece. Na tela azul, clique em Mais informações e depois em Executar assim mesmo.</p></div>
+      <div class="pergunta"><h3>Tem em português?</h3><p>Tudo: o launcher, o menu F1 dentro do jogo e a tradução do próprio jogo, que você liga ou desliga nos mods.</p></div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="final-titulo">
+    <h2 id="final-titulo">Bora caçar.</h2>
+    <p>Baixe, aponte os arquivos do seu console e clique em Jogar.</p>
+    <div class="final__baixar">
+      <a class="botao botao--claro" href="https://github.com/licasmp4/NoirMHGU-downloads/releases/latest/download/NoirMHGU-Setup.exe">Baixar pro Windows</a>
+      <a class="botao botao--escuro" href="https://github.com/licasmp4/NoirMHGU-downloads/releases">Todas as versões</a>
+    </div>
+    <p class="final__nota">Windows 10 ou 11 · 64 bits · placa de vídeo com Vulkan</p>
+    <img class="final__img janela" src="img/s/friends.jpg" width="1440" height="900" decoding="async" loading="lazy" alt="O perfil do Noir MH com as armas e os monstros mais caçados">
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape__colunas">
+    <ul><li>Baixar</li><li><a href="https://github.com/licasmp4/NoirMHGU-downloads/releases/latest/download/NoirMHGU-Setup.exe">Windows</a></li><li><a href="https://github.com/licasmp4/NoirMHGU-downloads/releases">Todas as versões</a></li></ul>
+    <ul><li>Ports</li><li><a href="https://github.com/morerokk/MHGURecomp">MHGURecomp, por morerokk</a></li><li><a href="https://github.com/Mango77x/MHForever">MHForever, por Mango77x</a></li></ul>
+    <ul><li>Comunidade</li><li><a href="https://gamebanana.com/games/17088">Mods no GameBanana</a></li><li><a href="https://github.com/licasmp4/NoirMHGU-downloads">O projeto no GitHub</a></li></ul>
+    <ul><li>Criado por</li><li><a href="https://github.com/licasmp4">licas.mp3</a></li><li>Com o visual do <a href="https://github.com/licasmp4/Noir-compartilhar-tela">Noir</a></li></ul>
+  </div>
+  <p class="rodape__marca" aria-label="Noir MH">NOIR MH</p>
+  <p class="rodape__legal">Monster Hunter © CAPCOM. Nintendo Switch e Nintendo 3DS são marcas da Nintendo. Projeto de fãs, sem ligação com a Capcom ou a Nintendo. Este site não tem e não distribui nenhum arquivo de jogo nem chave.</p>
+  <p class="rodape__legal">O port de Generations Ultimate é o MHGURecomp, do morerokk (licença MIT): todo o crédito do port é dele. Mods são de quem os fez, no GameBanana.</p>
+</footer>
+
+<script src="js/site.js" defer></script>
 </body>
 </html>

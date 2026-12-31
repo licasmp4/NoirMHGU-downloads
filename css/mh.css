@@ -1,0 +1,28 @@
+/* Noir MH: o que muda do site do Noir (o resto é o site.css dele, igual) */
+.topo__icone { width: 30px; height: 30px; border-radius: 8px; }
+.janela { aspect-ratio: 1440 / 900; }
+.final__img { aspect-ratio: 1440 / 600; object-position: 50% 30%; }
+
+/* números: sem foto, o fundo é a brasa do ícone */
+.numeros--brasa { min-height: 0; background: radial-gradient(70% 90% at 78% 30%, #5a1a10 0%, #1a0a08 55%, #000 100%); }
+.numeros--brasa::after { display: none; }
+.numeros--brasa .numeros__conteudo { padding: 120px var(--margem); }
+
+/* os jogos */
+.jogos { max-width: var(--larg); margin: 0 auto; padding: var(--secao) var(--margem) 24px; }
+.jogos__cabeca { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 40px; }
+.jogos__cabeca p { color: var(--tinta-2); font-size: 19px; max-width: 30ch; }
+.jogos__lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.jogo { display: flex; align-items: center; gap: 22px; padding: 18px 22px 18px 18px; border-radius: 22px; background: var(--sup-1); border: 1px solid rgba(255,255,255,.07); }
+.jogo img, .jogo__vazio { width: 96px; height: 96px; flex: none; border-radius: 16px; object-fit: cover; }
+.jogo__vazio { display: grid; place-items: center; background: var(--sup-3); font: 700 34px/1 var(--display); letter-spacing: -.03em; color: var(--tinta-3); }
+.jogo > div:not(.jogo__vazio) { flex: 1; min-width: 0; }
+.jogo h3 { font: 600 24px/1.15 var(--display); letter-spacing: -.02em; }
+.jogo p { margin-top: 6px; color: var(--tinta-2); font-size: 15px; }
+.jogo p a { color: var(--tinta); }
+.jogo__estado { flex: none; padding: 8px 14px; border-radius: 999px; background: var(--sup-3); font: 600 13px/1 var(--texto); color: var(--tinta-2); }
+.jogo__estado--pronto { background: var(--tinta); color: var(--tinta-inv); }
+@media (max-width: 960px) {
+  .jogos__cabeca { flex-direction: column; align-items: start; }
+  .jogos__lista { grid-template-columns: 1fr; }
+}

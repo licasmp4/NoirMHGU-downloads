@@ -50,7 +50,7 @@ Precisa de Windows 10 ou 11 de 64 bits e uma placa de vídeo com Vulkan.
 | Jogo | Port | Situação |
 |---|---|---|
 | Monster Hunter Generations Ultimate | [MHGURecomp](https://github.com/morerokk/MHGURecomp) | Pronto |
-| Monster Hunter 4 Ultimate | [MHForever](https://github.com/Mango77x/MHForever) | Em breve |
+| Monster Hunter 4 Ultimate | [MHForever](https://github.com/Mango77x/MHForever) | Novo: o launcher baixa o port e usa o .cci do seu cartucho |
 
 ## Perguntas
 
