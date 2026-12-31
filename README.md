@@ -32,6 +32,8 @@
 
 **Mods.** A aba Explorar puxa os mods do GameBanana com busca e categorias. Um clique baixa, instala e liga o mod (zip, 7z ou rar). Cada mod vem marcado como *só visual* ou *muda o jogo*. Antes de entrar num hub com mods ligados, o launcher pergunta se você quer jogar com ou sem eles, e quem está na sala vê a lista de cada um.
 
+**Status.** Na sua foto, lá em cima: Online, Não perturbe (sem convites nem avisos), Invisível (você vê os amigos, eles te veem offline) ou Offline.
+
 **O resto.** Tradução PT-BR, ícones de botão de Xbox, DualSense ou Switch, hitmarker, e o save vai e volta entre o PC e o Switch (JKSV ou Checkpoint). Em Ajustes, a aba **Tutoriais** junta todos os guias. Quando sai versão nova, aparece o botão **Atualizar** na barra de baixo.
 
 <p align="center">
