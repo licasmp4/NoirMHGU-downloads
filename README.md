@@ -32,9 +32,18 @@
 
 **Mods.** A aba Explorar puxa os mods do GameBanana com busca e categorias. Um clique baixa, instala e liga o mod (zip, 7z ou rar). Cada mod vem marcado como *só visual* ou *muda o jogo*. Antes de entrar num hub com mods ligados, o launcher pergunta se você quer jogar com ou sem eles, e quem está na sala vê a lista de cada um.
 
+**Instala sozinho.** Na primeira vez, o Noir MH acha no seu PC o prod.keys, o jogo e o update, e se atualiza sozinho depois, sem pedir o jogo de novo.
+
+**Com Switch (beta).** Com o ldn_mitm no Switch desbloqueado, PC e Switch jogam juntos na mesma rede Wi-Fi.
+
 **Status.** Na sua foto, lá em cima: Online, Não perturbe (sem convites nem avisos), Invisível (você vê os amigos, eles te veem offline) ou Offline.
 
 **O resto.** Tradução PT-BR, ícones de botão de Xbox, DualSense ou Switch, hitmarker, e o save vai e volta entre o PC e o Switch (JKSV ou Checkpoint). Em Ajustes, a aba **Tutoriais** junta todos os guias. Quando sai versão nova, aparece o botão **Atualizar** na barra de baixo.
+
+<p align="center">
+  <img src="img/shots/perfil-amigo.png" width="49%" alt="O perfil de um amigo">
+  <img src="img/shots/config.png" width="49%" alt="A configuração automática">
+</p>
 
 <p align="center">
   <img src="img/shots/coop.png" width="49%" alt="Como jogar junto">
