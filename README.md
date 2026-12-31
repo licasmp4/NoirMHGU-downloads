@@ -24,7 +24,7 @@
 
 **Gráfico.** Renderiza em 2K ou 4K mesmo em monitor Full HD e reduz com filtro, então o serrilhado some. Tem oclusão de ambiente, nitidez, MSAA até 4× e filtro anisotrópico 16×, com presets prontos (Máximo, Alto, Equilibrado, Leve). Tudo isso também muda dentro do jogo, no menu **F1**.
 
-**Os dois jogos.** Generations Ultimate e 4 Ultimate no mesmo launcher. No Início aparece o logo de verdade de cada jogo, tirado da sua cópia, e o filme de fundo troca junto.
+**O jogo.** No Início aparece o logo de verdade do Generations Ultimate, tirado da sua cópia, com o filme do jogo de fundo.
 
 **Amigos.** Entre com a conta do Noir e os seus amigos aparecem sozinhos: quem está online, HR, arma e missão de cada um, as salas abertas, o chat com GIF e o mural no perfil. O perfil do Noir MH (foto, banner e nome, GIF também) é separado do Noir.
 
@@ -33,8 +33,6 @@
 **Mods.** A aba Explorar puxa os mods do GameBanana com busca e categorias. Um clique baixa, instala e liga o mod (zip, 7z ou rar). Cada mod vem marcado como *só visual* ou *muda o jogo*. Antes de entrar num hub com mods ligados, o launcher pergunta se você quer jogar com ou sem eles, e quem está na sala vê a lista de cada um.
 
 **Instala sozinho.** Na primeira vez, o Noir MH acha no seu PC o prod.keys, o jogo e o update, e se atualiza sozinho depois, sem pedir o jogo de novo.
-
-**Com Switch (beta).** Com o ldn_mitm no Switch desbloqueado, PC e Switch jogam juntos na mesma rede Wi-Fi.
 
 **Status.** Na sua foto, lá em cima: Online, Não perturbe (sem convites nem avisos), Invisível (você vê os amigos, eles te veem offline) ou Offline.
 
@@ -70,7 +68,7 @@ Precisa de Windows 10 ou 11 de 64 bits e uma placa de vídeo com Vulkan.
 | Jogo | Port | Situação |
 |---|---|---|
 | Monster Hunter Generations Ultimate | [MHGURecomp](https://github.com/morerokk/MHGURecomp) | Pronto |
-| Monster Hunter 4 Ultimate | [MHForever](https://github.com/Mango77x/MHForever) | Pronto para jogar sozinho: o launcher baixa o port e usa o .cci do seu cartucho. O online depende do MHForever |
+| Monster Hunter 4 Ultimate | [MHForever](https://github.com/Mango77x/MHForever) | Em breve |
 
 ## Perguntas
 
