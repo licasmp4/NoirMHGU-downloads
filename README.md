@@ -1,145 +1,85 @@
-<div align="center">
+<p align="center"><img src="img/banner.png" alt="Noir MH"></p>
 
-<img src="img/icon.png" width="120" alt="NoirMHGU">
+<p align="center">
+  <a href="https://github.com/licasmp4/NoirMHGU-downloads/releases/latest/download/NoirMHGU-Setup.exe"><b>Baixar para Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://licasmp4.github.io/NoirMHGU-downloads/">Site</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/licasmp4/NoirMHGU-downloads/releases">Todas as versões</a>
+</p>
 
-# Noir<sub>MHGU</sub>
-
-### Monster Hunter Generations Ultimate no PC, com cara de app de verdade.
-
-O launcher do **[MHGURecomp](https://github.com/morerokk/MHGURecomp)** com o visual do **Noir**:<br>
-4K no monitor Full HD, caçada com os amigos, mods do GameBanana com um clique e atualização sozinho.
-
-<br>
-
-[![Baixar para Windows](https://img.shields.io/badge/Baixar_para_Windows-NoirMHGU--Setup.exe-f4f1ee?style=for-the-badge&logo=windows&logoColor=0a0a0b&labelColor=ffc46b)](https://github.com/licasmp4/NoirMHGU-downloads/releases/latest/download/NoirMHGU-Setup.exe)
-
-[![Versão](https://img.shields.io/github/v/release/licasmp4/NoirMHGU-downloads?style=flat-square&label=vers%C3%A3o&color=ffc46b&labelColor=1a1a1e)](https://github.com/licasmp4/NoirMHGU-downloads/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/licasmp4/NoirMHGU-downloads/total?style=flat-square&label=downloads&color=ff8a5c&labelColor=1a1a1e)](https://github.com/licasmp4/NoirMHGU-downloads/releases)
-![Windows 10 e 11](https://img.shields.io/badge/Windows-10%20%7C%2011-7ee2a8?style=flat-square&labelColor=1a1a1e)
-[![Site](https://img.shields.io/badge/site-licasmp4.github.io-f4f1ee?style=flat-square&labelColor=1a1a1e)](https://licasmp4.github.io/NoirMHGU-downloads/)
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/licasmp4/NoirMHGU-downloads?style=flat-square&label=vers%C3%A3o&color=2b2b30&labelColor=111114" alt="versão">
+  <img src="https://img.shields.io/github/downloads/licasmp4/NoirMHGU-downloads/total?style=flat-square&label=downloads&color=2b2b30&labelColor=111114" alt="downloads">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2b2b30?style=flat-square&labelColor=111114" alt="Windows 10 e 11">
+</p>
 
 <br>
 
-<img src="img/shots/inicio.png" width="900" alt="Tela inicial do NoirMHGU">
+**Noir MH** é um launcher para jogar Monster Hunter no PC com o visual do [Noir](https://github.com/licasmp4/Noir-compartilhar-tela). Ele roda o **[MHGURecomp](https://github.com/morerokk/MHGURecomp)**, o port nativo de *Monster Hunter Generations Ultimate* feito pelo morerokk, e cuida de tudo em volta: instalação, gráfico, amigos, mods e atualização.
 
-</div>
+<p align="center"><img src="img/shots/inicio.png" alt="Tela inicial"></p>
 
-<br>
+## Recursos
 
-## ✦ O que vem nele
+**Gráfico.** Renderiza em 2K ou 4K mesmo em monitor Full HD e reduz com filtro, então o serrilhado some. Tem oclusão de ambiente, nitidez, MSAA até 4× e filtro anisotrópico 16×, com presets prontos (Máximo, Alto, Equilibrado, Leve). Tudo isso também muda dentro do jogo, no menu **F1**.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Amigos.** Mostra quem está online e o que cada um está fazendo: HR, arma e missão. Dá para entrar no hub de um amigo com um clique. O perfil aceita foto e banner, inclusive GIF, e mostra a arma mais usada e o monstro favorito.
 
-#### 🔥 Gráfico no talo
-- Renderiza em **2K ou 4K mesmo no monitor Full HD** (supersampling) e reduz com filtro bom: serrilhado some.
-- **Oclusão de ambiente** (sombra nos cantos e embaixo dos monstros), **nitidez**, MSAA até 4×, filtro anisotrópico 16×.
-- Presets prontos: **Máximo, Alto, Equilibrado, Leve**.
-- Tudo também **dentro do jogo**: aperte **F1** (ou − e + juntos no controle).
+**Mods.** A aba Explorar puxa os mods do GameBanana com busca e categorias. Um clique baixa, instala e liga o mod (zip, 7z ou rar). Cada mod vem marcado como *só visual* ou *muda o jogo*. Antes de entrar num hub com mods ligados, o launcher pergunta se você quer jogar com ou sem eles, e quem está na sala vê a lista de cada um.
 
-</td>
-<td width="50%" valign="top">
+**O resto.** Tradução PT-BR, ícones de botão de Xbox, DualSense ou Switch, hitmarker, e o save vai e volta entre o PC e o Switch (JKSV ou Checkpoint). Quando sai versão nova, aparece o botão **Atualizar**.
 
-#### 🤝 Caçar junto
-- Lista de amigos com **quem está online** e o que está fazendo: HR, arma, missão.
-- Entrar no hub do amigo com um clique.
-- **Perfil** com foto e banner (aceita **GIF**), HR, arma mais usada e monstro favorito.
-- Aviso no jogo quando alguém da sala usa mods: ninguém dessincroniza no escuro.
+<p align="center">
+  <img src="img/shots/mods.png" width="49%" alt="Explorar mods">
+  <img src="img/shots/mod.png" width="49%" alt="Página de um mod">
+</p>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+## Instalação
 
-#### 🧩 Mods do GameBanana
-- Aba **Explorar**: busca, categorias, mais populares e mais curtidos.
-- **Baixa, instala e liga com um clique** (zip, 7z e rar), com conferência do arquivo.
-- Cada mod marcado como **"Só visual"** ou **"Muda o jogo"**.
-- Antes de jogar online com mods, o launcher pergunta: **com ou sem mods desta vez?**
+1. Baixe o **[NoirMHGU-Setup.exe](https://github.com/licasmp4/NoirMHGU-downloads/releases/latest/download/NoirMHGU-Setup.exe)** e abra.
+2. Na primeira vez, o launcher pede os arquivos do **seu** Switch: as chaves (`prod.keys`) e o jogo na versão 1.4.0.
+3. Clique em **Jogar**.
 
-</td>
-<td width="50%" valign="top">
+Se o Windows mostrar *"O Windows protegeu o seu PC"*, clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o instalador ainda não tem assinatura paga da Microsoft.
 
-#### ✨ O resto
-- **Tradução PT-BR**, ícones de botão **Xbox, DualSense (colorido de PS4) ou Switch**, hitmarker.
-- **Levar o save pro Switch** (JKSV ou Checkpoint) e trazer de volta.
-- Os filmes do jogo de fundo, o vidro do Noir em tudo e o fantasma do Noir de mascote.
-- **Atualiza sozinho**: saiu versão nova, aparece o botão **Atualizar**.
+Precisa de Windows 10 ou 11 de 64 bits e uma placa de vídeo com Vulkan.
 
-</td>
-</tr>
-</table>
+## Jogos
 
-<div align="center">
-<img src="img/shots/mods.png" width="49%" alt="Explorar mods do GameBanana">
-<img src="img/shots/mod.png" width="49%" alt="Página de um mod">
-</div>
+| Jogo | Port | Situação |
+|---|---|---|
+| Monster Hunter Generations Ultimate | [MHGURecomp](https://github.com/morerokk/MHGURecomp) | Pronto |
+| Monster Hunter 4 Ultimate | [MHForever](https://github.com/Mango77x/MHForever) | Em breve |
 
-## ✦ Como instalar
-
-1. **[Baixe o `NoirMHGU-Setup.exe`](https://github.com/licasmp4/NoirMHGU-downloads/releases/latest/download/NoirMHGU-Setup.exe)** e abra.
-2. Na primeira vez, o launcher pede os arquivos do **seu** Switch:
-   - as chaves (`prod.keys`), tiradas do seu console;
-   - o jogo, **versão 1.4.0** (com a atualização), que você mesmo copiou do seu cartucho ou conta.
-3. Clique em **Jogar**. Pronto.
-
-> [!NOTE]
-> **"O Windows protegeu o seu PC"?** Clique em **Mais informações → Executar assim mesmo**.
-> O instalador ainda não tem assinatura paga da Microsoft. Ele é o mesmo arquivo publicado aqui, e o launcher confere cada atualização antes de instalar.
-
-**Precisa de:** Windows 10 ou 11 de 64 bits · placa de vídeo com Vulkan · ~2 GB livres além do jogo.
-
-## ✦ Perguntas
+## Perguntas
 
 <details>
-<summary><b>Vocês disponibilizam o jogo?</b></summary>
-<br>
+<summary><b>O jogo vem junto?</b></summary>
 
-**Não, e não vão disponibilizar.** Distribuir o jogo, as chaves ou qualquer arquivo da Nintendo ou da Capcom é pirataria, e é crime. Aqui só tem o launcher. Você usa o jogo que comprou, copiado do seu próprio Switch.
+Não, e não vai vir. Distribuir o jogo, as chaves ou qualquer arquivo da Nintendo ou da Capcom é pirataria. Aqui só tem o launcher: você usa o jogo que comprou, copiado do seu próprio console.
 </details>
 
 <details>
-<summary><b>Posso jogar online com quem não tem mod?</b></summary>
-<br>
+<summary><b>Dá para jogar online com quem não usa mods?</b></summary>
 
-Com mods **"Só visual"** (textura, tradução, interface, música), pode. Mods que **mudam o jogo** (itens, dano, monstros) e cheats precisam estar iguais em todo mundo do hub, senão a caçada pode dessincronizar. O launcher avisa e deixa você entrar sem mods só daquela vez.
+Com mods só visuais (textura, tradução, interface, música), sim. Mods que mudam o jogo e cheats precisam ser os mesmos para todo mundo no hub, senão a caçada pode dessincronizar. Nesse caso o launcher avisa e deixa você entrar sem mods só daquela vez.
 </details>
 
 <details>
-<summary><b>Meu save do Switch funciona?</b></summary>
-<br>
+<summary><b>Como funciona a atualização?</b></summary>
 
-Funciona nos dois sentidos. Em **Ajustes → Save e Switch**: coloque o cartão SD do Switch no PC e o launcher cria o backup no formato do **JKSV** ou do **Checkpoint**, pronto para restaurar no console. Para trazer, é o mesmo caminho ao contrário. O save antigo do PC fica guardado antes de qualquer troca.
+O launcher confere os releases deste repositório quando abre e de tempos em tempos. Quando sai versão nova, ele baixa só a parte que mudou, instala e abre de novo.
 </details>
 
-<details>
-<summary><b>Como atualiza?</b></summary>
-<br>
+## Créditos
 
-O launcher confere esta página de releases quando abre e de tempos em tempos. Saiu versão nova, aparece **Atualizar** no alto: ele baixa só o que mudou, instala e abre de novo.
-</details>
-
-## ✦ Vem aí
-
-- 🗺️ **Salas e convites por dentro do jogo**: lista de salas com ping e convidar amigo sem código.
-- 🌐 **Conexão mais estável**: relay em São Paulo e conexão direta quando a rede deixa.
-- 🐉 **Monster Hunter 4 Ultimate** no mesmo launcher.
-
-## ✦ Créditos
-
-| | |
-|---|---|
-| **[MHGURecomp](https://github.com/morerokk/MHGURecomp)**, por **morerokk** | O port para PC que faz o jogo rodar. **Todo o crédito do port é dele.** Licença MIT. |
-| **NoirMHGU**, por **licas.mp3** | O launcher, o visual e as melhorias, com o design do **Noir**. |
-| **[hactool](https://github.com/SciresM/hactool)**, por SciresM | Lê os arquivos do Switch na instalação. Licença ISC. |
-| **[GameBanana](https://gamebanana.com/games/17088)** | Onde ficam os mods. Cada mod é de quem fez: veja os créditos na página dele. |
-| **Inter** e **IBM Plex Mono** | As fontes. SIL Open Font License. |
+- **[MHGURecomp](https://github.com/morerokk/MHGURecomp)**, por **morerokk**: o port que faz o jogo rodar no PC. Todo o crédito do port é dele (licença MIT).
+- **Noir MH**, por **licas.mp3**: o launcher, o visual e as melhorias.
+- **[hactool](https://github.com/SciresM/hactool)**, por SciresM: lê os arquivos do Switch na instalação (ISC).
+- **[GameBanana](https://gamebanana.com/games/17088)**: onde ficam os mods. Cada mod pertence a quem fez.
+- Fontes **Inter** e **IBM Plex Mono** (SIL Open Font License).
 
 <br>
 
-<div align="center">
-<img src="img/fantasma.png" width="90" alt="">
-
-<sub>Monster Hunter Generations Ultimate © CAPCOM. Projeto de fãs, sem ligação com a Capcom ou a Nintendo.<br>Este repositório guarda só os instaladores do launcher e o site: nada do jogo, nenhuma chave.</sub>
-</div>
+<p align="center"><sub>Monster Hunter © CAPCOM. Projeto de fãs, sem ligação com a Capcom ou a Nintendo.<br>Este repositório guarda só os instaladores e o site. Nenhum arquivo de jogo, nenhuma chave.</sub></p>
